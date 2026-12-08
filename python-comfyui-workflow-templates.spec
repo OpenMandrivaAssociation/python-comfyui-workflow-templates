@@ -1,5 +1,5 @@
 Name:		python-comfyui-workflow-templates
-Version:	0.11.127
+Version:	0.11.128
 Release:	1
 Summary:	ComfyUI workflow template bundle
 License:	MIT
